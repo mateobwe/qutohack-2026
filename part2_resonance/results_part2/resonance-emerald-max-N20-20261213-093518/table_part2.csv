@@ -1,0 +1,5 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),"Std-dev (of different runs for your result, atleast 10)",Margin,Raw / processed,Link to notebook
+"GHZ-20 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.56911,0.5,0.01371,5.04,raw,project_emerald_N16.ipynb
+"GHZ-20 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.69898,0.5,0.02187,9.1,processed (REM),project_emerald_N16.ipynb
+Negative control: GHZ-19 x |+> (biseparable),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.28939,0.5,0.01372,-15.36,raw,project_emerald_N16.ipynb
+Negative control: GHZ-19 x |+> (biseparable),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.35318,0.5,0.0172,-8.54,processed (REM),project_emerald_N16.ipynb

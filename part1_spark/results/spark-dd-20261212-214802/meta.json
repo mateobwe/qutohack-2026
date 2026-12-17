@@ -1,0 +1,22 @@
+{
+ "states": [
+  "ghz",
+  "star_graph",
+  "linear_cluster",
+  "ghz@minus",
+  "ghz@01010",
+  "product",
+  "ghz4_plus",
+  "product@stab"
+ ],
+ "optimizations": "native CZ only, star-centred layout (centre QB3, branches ['QB4', 'QB1', 'QB5', 'QB2']), no SWAP, CZ count checked, opt_level=1 seed=1234, 4000 shots x 10 jobs, DD on, backend=spark, calibration=78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+ "branch_order": [
+  3,
+  0,
+  4,
+  1
+ ],
+ "dd": true,
+ "calibration_set_id": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+ "calibration_locked": true
+}

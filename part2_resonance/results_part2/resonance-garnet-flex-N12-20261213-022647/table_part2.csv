@@ -1,0 +1,38 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),"Std-dev (of different runs for your result, atleast 10)",Margin,Raw / processed,Link to notebook
+GHZ-12 (|000000000000>+|111111111111>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.62973,0.5,0.01135,11.43,raw,project.ipynb
+GHZ-12 (|000000000000>+|111111111111>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.90507,0.5,0.02854,14.19,processed (REM),project.ipynb
+GHZ-12 (|000000000000>+|111111111111>),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.63681,0.5,0.00701,19.51,raw,project.ipynb
+GHZ-12 (|000000000000>+|111111111111>),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.90852,0.5,0.02013,20.29,processed (REM),project.ipynb
+GHZ-12 (|011100110010>-|100011001101>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.62952,0.5,0.017,7.62,raw,project.ipynb
+GHZ-12 (|011100110010>-|100011001101>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.90634,0.5,0.0246,16.52,processed (REM),project.ipynb
+GHZ-12 (|010011001111>+|101100110000>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.65321,0.5,0.01656,9.25,raw,project.ipynb
+GHZ-12 (|010011001111>+|101100110000>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.93967,0.5,0.02686,16.37,processed (REM),project.ipynb
+GHZ-12 (|000000000000>-|111111111111>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.62475,0.5,0.01496,8.34,raw,project.ipynb
+GHZ-12 (|000000000000>-|111111111111>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.89872,0.5,0.02194,18.18,processed (REM),project.ipynb
+Linear cluster-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.68747,0.5,0.00981,19.11,raw,project.ipynb
+Linear cluster-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.95233,0.5,0.02941,15.38,processed (REM),project.ipynb
+2D cluster (lattice patch)-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.61772,0.5,0.01081,10.89,raw,project.ipynb
+2D cluster (lattice patch)-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.88729,0.5,0.02018,19.2,processed (REM),project.ipynb
+Tree graph-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.64015,0.5,0.01169,11.99,raw,project.ipynb
+Tree graph-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.92315,0.5,0.02542,16.65,processed (REM),project.ipynb
+Ring graph-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.6006,0.5,0.01001,10.05,raw,project.ipynb
+Ring graph-12,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.85377,0.5,0.02822,12.54,processed (REM),project.ipynb
+Linear cluster-12,Toth-Guhne 2-setting stabilizer witness S=P_A+P_B; GME if S>3/2,1.5715,1.5,0.02987,2.39,raw,project.ipynb
+2D cluster (lattice patch)-12,Toth-Guhne 2-setting stabilizer witness S=P_A+P_B; GME if S>3/2,1.44225,1.5,0.03635,-1.59,raw,project.ipynb
+"Linear cluster-12 Z^a, a=100001000111","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.68465,0.5,0.01416,13.04,raw,project.ipynb
+"Linear cluster-12 Z^a, a=100001000111","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.95135,0.5,0.01966,22.96,processed (REM),project.ipynb
+"2D cluster (lattice patch)-12 Z^a, a=100001000111","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.64152,0.5,0.01384,10.23,raw,project.ipynb
+"2D cluster (lattice patch)-12 Z^a, a=100001000111","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.91723,0.5,0.02446,17.06,processed (REM),project.ipynb
+"Linear cluster-12 Z^a, a=101010010100","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.68661,0.5,0.01382,13.5,raw,project.ipynb
+"Linear cluster-12 Z^a, a=101010010100","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.9444,0.5,0.03044,14.6,processed (REM),project.ipynb
+"2D cluster (lattice patch)-12 Z^a, a=101010010100","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.60867,0.5,0.01393,7.8,raw,project.ipynb
+"2D cluster (lattice patch)-12 Z^a, a=101010010100","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.87685,0.5,0.02611,14.43,processed (REM),project.ipynb
+Negative control: product |+>^12 vs GHZ-12 (|000000000000>+|111111111111>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",-0.00448,0.5,0.00621,-81.25,raw,project.ipynb
+Negative control: product |+>^12 vs GHZ-12 (|000000000000>+|111111111111>),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.00316,0.5,0.01078,-46.11,processed (REM),project.ipynb
+Negative control: GHZ-11 x |+> (biseparable),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.31744,0.5,0.01889,-9.66,raw,project.ipynb
+Negative control: GHZ-11 x |+> (biseparable),"GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.44878,0.5,0.02701,-1.9,processed (REM),project.ipynb
+Negative control: 2D cluster (lattice patch)-12 with vertex 0 cut (biseparable),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.1578,0.5,0.04624,-7.4,raw,project.ipynb
+Negative control: 2D cluster (lattice patch)-12 with vertex 0 cut (biseparable),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.2144,0.5,0.06285,-4.54,processed (REM),project.ipynb
+Negative control: Linear cluster-12 with vertex 0 cut (biseparable),Toth-Guhne 2-setting stabilizer witness S=P_A+P_B; GME if S>3/2,0.82725,1.5,0.04073,-16.52,raw,project.ipynb
+Negative control: Linear cluster-12 with vertex 0 cut (biseparable),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.18777,0.5,0.05762,-5.42,raw,project.ipynb
+Negative control: Linear cluster-12 with vertex 0 cut (biseparable),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=40/run, resampled]",0.24523,0.5,0.07554,-3.37,processed (REM),project.ipynb

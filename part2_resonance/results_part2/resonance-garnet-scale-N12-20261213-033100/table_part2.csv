@@ -1,0 +1,9 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),"Std-dev (of different runs for your result, atleast 10)",Margin,Raw / processed,Link to notebook
+"GHZ-14 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.59463,0.5,0.00763,12.4,raw,project.ipynb
+"GHZ-14 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.92278,0.5,0.01488,28.41,processed (REM),project.ipynb
+"GHZ-16 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.50386,0.5,0.01594,0.24,raw,project.ipynb
+"GHZ-16 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.82976,0.5,0.0341,9.67,processed (REM),project.ipynb
+"GHZ-18 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.41734,0.5,0.01583,-5.22,raw,project.ipynb
+"GHZ-18 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.80333,0.5,0.03697,8.2,processed (REM),project.ipynb
+"GHZ-20 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.36217,0.5,0.01441,-9.57,raw,project.ipynb
+"GHZ-20 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.73725,0.5,0.03916,6.06,processed (REM),project.ipynb

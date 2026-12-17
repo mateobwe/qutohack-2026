@@ -1,0 +1,5 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),"Std-dev (of different runs for your result, atleast 10)",Margin,Raw / processed,Link to notebook
+2D cluster (lattice patch)-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.46801,0.5,0.01601,-2.0,raw,project.ipynb
+2D cluster (lattice patch)-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.77132,0.5,0.02232,12.16,processed (REM),project.ipynb
+Tree graph-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.49648,0.5,0.01954,-0.18,raw,project.ipynb
+Tree graph-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.81842,0.5,0.0312,10.21,processed (REM),project.ipynb

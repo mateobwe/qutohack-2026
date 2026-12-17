@@ -1,0 +1,29 @@
+# Credentials: never commit these
+tokens.json
+*tokens*.json
+.env
+*.env
+secrets*
+
+# Archives (rebuild them from the sources instead)
+*.zip
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter configuration files
+.jupyter/
+
+# Ignore virtual environment folders
+venv/
+env/
+.venv/
+.env/
+
+# Ignore system files
+.DS_Store
+Thumbs.db

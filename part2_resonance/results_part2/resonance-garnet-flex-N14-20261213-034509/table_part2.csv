@@ -1,0 +1,13 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),"Std-dev (of different runs for your result, atleast 10)",Margin,Raw / processed,Link to notebook
+Linear cluster-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.57797,0.5,0.01621,4.81,raw,project.ipynb
+Linear cluster-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.84952,0.5,0.02312,15.12,processed (REM),project.ipynb
+2D cluster (lattice patch)-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.57651,0.5,0.00364,21.04,raw,project.ipynb
+2D cluster (lattice patch)-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.87413,0.5,0.02078,18.0,processed (REM),project.ipynb
+Tree graph-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.60237,0.5,0.01182,8.66,raw,project.ipynb
+Tree graph-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.92219,0.5,0.02383,17.71,processed (REM),project.ipynb
+Ring graph-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.62108,0.5,0.01199,10.1,raw,project.ipynb
+Ring graph-14,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.8748,0.5,0.02016,18.59,processed (REM),project.ipynb
+"Linear cluster-14 Z^a, a=10000100011110","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.57588,0.5,0.01866,4.07,raw,project.ipynb
+"Linear cluster-14 Z^a, a=10000100011110","Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=20/run, resampled]",0.84699,0.5,0.02078,16.7,processed (REM),project.ipynb
+Negative control: 2D cluster (lattice patch)-14 with vertex 6 cut (biseparable),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.15183,0.5,0.03411,-10.21,raw,project.ipynb
+Negative control: 2D cluster (lattice patch)-14 with vertex 6 cut (biseparable),"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.20972,0.5,0.04661,-6.23,processed (REM),project.ipynb

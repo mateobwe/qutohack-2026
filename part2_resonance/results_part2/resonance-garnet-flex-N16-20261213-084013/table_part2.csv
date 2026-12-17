@@ -1,0 +1,7 @@
+State type,Method,Result (entanglement),Threshold (to prove entanglement),"Std-dev (of different runs for your result, atleast 10)",Margin,Raw / processed,Link to notebook
+2D cluster (lattice patch)-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.4825,0.5,0.01517,-1.15,raw,project.ipynb
+2D cluster (lattice patch)-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.78729,0.5,0.01534,18.73,processed (REM),project.ipynb
+Tree graph-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.50428,0.5,0.0173,0.25,raw,project.ipynb
+Tree graph-16,"Direct fidelity estimation, K random stabilizers (unbiased); GME if F>1/2 [K=30/run, resampled]",0.82459,0.5,0.02534,12.81,processed (REM),project.ipynb
+"GHZ-16 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.48408,0.5,0.01535,-1.04,raw,project.ipynb
+"GHZ-16 (|m>+|m_bar>, |m|=0)","GHZ fidelity witness F=(P+C)/2, populations + parity oscillation (N+1 settings); GME if F>1/2",0.81719,0.5,0.02703,11.74,processed (REM),project.ipynb

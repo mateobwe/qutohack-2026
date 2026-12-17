@@ -1,0 +1,20 @@
+{
+ "backend": "spark",
+ "calibration": "78ca3e2f-e0df-4052-97f9-9072f9c10c58",
+ "branch_order": [
+  3,
+  0,
+  4,
+  1
+ ],
+ "experiments": {
+  "w": true,
+  "w_control": true,
+  "mermin": true,
+  "svetlichny": false,
+  "tomography": false
+ },
+ "runs": 10,
+ "shots": 4000,
+ "dd": false
+}
